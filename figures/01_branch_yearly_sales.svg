@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 500" width="920" height="500" style="background:#FFFFFF;font-family:Segoe UI, Arial, Helvetica, sans-serif;">
+<rect width="920" height="500" fill="#FFFFFF"/>
+<text x="85" y="36" font-size="20" font-weight="700" fill="#1F2937">Net Sales Revenue by Branch Across 3 Years (2023–2025)</text>
+<text x="85" y="58" font-size="13" fill="#6B7280">Ladprao (Q4) leads every year with 3.05M THB total and +9.15% cumulative growth (CAGR +4.48%/yr)</text>
+<rect x="650" y="68" width="14" height="14" rx="2" fill="#93C5FD"/>
+<text x="670" y="80" font-size="12" fill="#1F2937">2023</text>
+<rect x="725" y="68" width="14" height="14" rx="2" fill="#3B82F6"/>
+<text x="745" y="80" font-size="12" fill="#1F2937">2024</text>
+<rect x="800" y="68" width="14" height="14" rx="2" fill="#1E3A8A"/>
+<text x="820" y="80" font-size="12" fill="#1F2937">2025</text>
+<line x1="85" y1="425.0" x2="880" y2="425.0" stroke="#1F2937" stroke-width="1.5"/>
+<text x="75" y="429.0" text-anchor="end" font-size="12" fill="#6B7280">0</text>
+<line x1="85" y1="370.0" x2="880" y2="370.0" stroke="#E5E7EB" stroke-width="1"/>
+<text x="75" y="374.0" text-anchor="end" font-size="12" fill="#6B7280">200k</text>
+<line x1="85" y1="315.0" x2="880" y2="315.0" stroke="#E5E7EB" stroke-width="1"/>
+<text x="75" y="319.0" text-anchor="end" font-size="12" fill="#6B7280">400k</text>
+<line x1="85" y1="260.0" x2="880" y2="260.0" stroke="#E5E7EB" stroke-width="1"/>
+<text x="75" y="264.0" text-anchor="end" font-size="12" fill="#6B7280">600k</text>
+<line x1="85" y1="205.0" x2="880" y2="205.0" stroke="#E5E7EB" stroke-width="1"/>
+<text x="75" y="209.0" text-anchor="end" font-size="12" fill="#6B7280">800k</text>
+<line x1="85" y1="150.0" x2="880" y2="150.0" stroke="#E5E7EB" stroke-width="1"/>
+<text x="75" y="154.0" text-anchor="end" font-size="12" fill="#6B7280">1,000k</text>
+<line x1="85" y1="95.0" x2="880" y2="95.0" stroke="#E5E7EB" stroke-width="1"/>
+<text x="75" y="99.0" text-anchor="end" font-size="12" fill="#6B7280">1,200k</text>
+<text x="22" y="260.0" text-anchor="middle" font-size="12" font-weight="600" fill="#6B7280" transform="rotate(-90 22 260.0)">Net Sales Revenue (THB)</text>
+<rect x="113.4" y="176.1" width="42" height="248.9" rx="3" fill="#93C5FD"/>
+<text x="134.4" y="170.1" text-anchor="middle" font-size="10.5" font-weight="600" fill="#1F2937">905k</text>
+<rect x="163.4" y="181.3" width="42" height="243.7" rx="3" fill="#3B82F6"/>
+<text x="184.4" y="175.3" text-anchor="middle" font-size="10.5" font-weight="600" fill="#1F2937">886k</text>
+<rect x="213.4" y="174.3" width="42" height="250.7" rx="3" fill="#1E3A8A"/>
+<text x="234.4" y="168.3" text-anchor="middle" font-size="10.5" font-weight="600" fill="#1F2937">912k</text>
+<text x="184.4" y="447" text-anchor="middle" font-size="13.5" font-weight="700" fill="#1F2937">Siam (Q1)</text>
+<text x="184.4" y="465" text-anchor="middle" font-size="11.5" fill="#6B7280">Total: 2.70M | CAGR: +0.37%</text>
+<rect x="312.1" y="220.6" width="42" height="204.4" rx="3" fill="#93C5FD"/>
+<text x="333.1" y="214.6" text-anchor="middle" font-size="10.5" font-weight="600" fill="#1F2937">743k</text>
+<rect x="362.1" y="214.1" width="42" height="210.9" rx="3" fill="#3B82F6"/>
+<text x="383.1" y="208.1" text-anchor="middle" font-size="10.5" font-weight="600" fill="#1F2937">767k</text>
+<rect x="412.1" y="211.4" width="42" height="213.6" rx="3" fill="#1E3A8A"/>
+<text x="433.1" y="205.4" text-anchor="middle" font-size="10.5" font-weight="600" fill="#1F2937">777k</text>
+<text x="383.1" y="447" text-anchor="middle" font-size="13.5" font-weight="700" fill="#1F2937">Silom (Q2)</text>
+<text x="383.1" y="465" text-anchor="middle" font-size="11.5" fill="#6B7280">Total: 2.29M | CAGR: +2.23%</text>
+<rect x="510.9" y="201.5" width="42" height="223.5" rx="3" fill="#93C5FD"/>
+<text x="531.9" y="195.5" text-anchor="middle" font-size="10.5" font-weight="600" fill="#1F2937">813k</text>
+<rect x="560.9" y="176.4" width="42" height="248.6" rx="3" fill="#3B82F6"/>
+<text x="581.9" y="170.4" text-anchor="middle" font-size="10.5" font-weight="600" fill="#1F2937">904k</text>
+<rect x="610.9" y="190.7" width="42" height="234.3" rx="3" fill="#1E3A8A"/>
+<text x="631.9" y="184.7" text-anchor="middle" font-size="10.5" font-weight="600" fill="#1F2937">852k</text>
+<text x="581.9" y="447" text-anchor="middle" font-size="13.5" font-weight="700" fill="#1F2937">Ratchada (Q3)</text>
+<text x="581.9" y="465" text-anchor="middle" font-size="11.5" fill="#6B7280">Total: 2.57M | CAGR: +2.38%</text>
+<rect x="691.2" y="89" width="178.8" height="336" rx="6" fill="#F0FDFA" stroke="#99F6E4" stroke-width="1"/>
+<rect x="709.6" y="153.3" width="42" height="271.7" rx="3" fill="#93C5FD"/>
+<text x="730.6" y="147.3" text-anchor="middle" font-size="10.5" font-weight="600" fill="#1F2937">988k</text>
+<rect x="759.6" y="153.1" width="42" height="271.9" rx="3" fill="#3B82F6"/>
+<text x="780.6" y="147.1" text-anchor="middle" font-size="10.5" font-weight="600" fill="#1F2937">989k</text>
+<rect x="809.6" y="128.5" width="42" height="296.5" rx="3" fill="#0F766E"/>
+<text x="830.6" y="122.5" text-anchor="middle" font-size="10.5" font-weight="600" fill="#1F2937">1078k</text>
+<text x="780.6" y="447" text-anchor="middle" font-size="13.5" font-weight="700" fill="#0F766E">Ladprao (Q4)</text>
+<text x="780.6" y="465" text-anchor="middle" font-size="11.5" fill="#6B7280">Total: 3.05M | CAGR: +4.48%</text>
+<rect x="732.6" y="99" width="96" height="20" rx="10" fill="#0F766E"/>
+<text x="780.6" y="113" text-anchor="middle" font-size="11" font-weight="700" fill="#FFFFFF">WINNER (#1)</text>
+</svg>

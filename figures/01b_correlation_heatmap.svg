@@ -1,0 +1,239 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1140 520" font-family="Segoe UI, Arial, sans-serif">
+<rect width="1140" height="520" fill="#FFFFFF"/>
+<text x="570.0" y="28" text-anchor="middle" font-size="17" font-weight="700" fill="#0F172A">Correlation Analysis (Transaction Level, n = 10,000) — RdBu: Blue = Positive, Red = Negative</text>
+<text x="335.0" y="54" text-anchor="middle" font-size="14" font-weight="700" fill="#0F172A">Pearson Correlation Matrix (Linear)</text>
+<text x="167" y="92.0" text-anchor="end" font-size="11" fill="#1E293B">Volume (Bag)</text>
+<rect x="175" y="68" width="40" height="40" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="0.6"/>
+<rect x="215" y="68" width="40" height="40" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="0.6"/>
+<rect x="255" y="68" width="40" height="40" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="0.6"/>
+<rect x="295" y="68" width="40" height="40" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="0.6"/>
+<rect x="335" y="68" width="40" height="40" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="0.6"/>
+<rect x="375" y="68" width="40" height="40" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="0.6"/>
+<rect x="415" y="68" width="40" height="40" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="0.6"/>
+<rect x="455" y="68" width="40" height="40" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="0.6"/>
+<text x="167" y="132.0" text-anchor="end" font-size="11" fill="#1E293B">Bag_Weight_g</text>
+<rect x="175" y="108" width="40" height="40" fill="#DAE9F0" stroke="#FFFFFF" stroke-width="1.2"/>
+<text x="195.0" y="132.0" text-anchor="middle" font-size="10.5" font-weight="600" fill="#0F172A">0.07</text>
+<rect x="215" y="108" width="40" height="40" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="0.6"/>
+<rect x="255" y="108" width="40" height="40" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="0.6"/>
+<rect x="295" y="108" width="40" height="40" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="0.6"/>
+<rect x="335" y="108" width="40" height="40" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="0.6"/>
+<rect x="375" y="108" width="40" height="40" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="0.6"/>
+<rect x="415" y="108" width="40" height="40" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="0.6"/>
+<rect x="455" y="108" width="40" height="40" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="0.6"/>
+<text x="167" y="172.0" text-anchor="end" font-size="11" fill="#1E293B">Price (THB)/Bag</text>
+<rect x="175" y="148" width="40" height="40" fill="#D9E8F0" stroke="#FFFFFF" stroke-width="1.2"/>
+<text x="195.0" y="172.0" text-anchor="middle" font-size="10.5" font-weight="600" fill="#0F172A">0.07</text>
+<rect x="215" y="148" width="40" height="40" fill="#073568" stroke="#FFFFFF" stroke-width="1.2"/>
+<text x="235.0" y="172.0" text-anchor="middle" font-size="10.5" font-weight="600" fill="#FFFFFF">0.98</text>
+<rect x="255" y="148" width="40" height="40" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="0.6"/>
+<rect x="295" y="148" width="40" height="40" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="0.6"/>
+<rect x="335" y="148" width="40" height="40" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="0.6"/>
+<rect x="375" y="148" width="40" height="40" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="0.6"/>
+<rect x="415" y="148" width="40" height="40" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="0.6"/>
+<rect x="455" y="148" width="40" height="40" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="0.6"/>
+<text x="167" y="212.0" text-anchor="end" font-size="11" fill="#1E293B">Discount</text>
+<rect x="175" y="188" width="40" height="40" fill="#F4F6F6" stroke="#FFFFFF" stroke-width="1.2"/>
+<text x="195.0" y="212.0" text-anchor="middle" font-size="10.5" font-weight="600" fill="#0F172A">0.01</text>
+<rect x="215" y="188" width="40" height="40" fill="#F6F6F7" stroke="#FFFFFF" stroke-width="1.2"/>
+<text x="235.0" y="212.0" text-anchor="middle" font-size="10.5" font-weight="600" fill="#0F172A">0.00</text>
+<rect x="255" y="188" width="40" height="40" fill="#F7F7F7" stroke="#FFFFFF" stroke-width="1.2"/>
+<text x="275.0" y="212.0" text-anchor="middle" font-size="10.5" font-weight="600" fill="#0F172A">-0.00</text>
+<rect x="295" y="188" width="40" height="40" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="0.6"/>
+<rect x="335" y="188" width="40" height="40" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="0.6"/>
+<rect x="375" y="188" width="40" height="40" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="0.6"/>
+<rect x="415" y="188" width="40" height="40" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="0.6"/>
+<rect x="455" y="188" width="40" height="40" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="0.6"/>
+<text x="167" y="252.0" text-anchor="end" font-size="11" fill="#1E293B">Sales Revenue (THB)</text>
+<rect x="175" y="228" width="40" height="40" fill="#154F8C" stroke="#FFFFFF" stroke-width="1.2"/>
+<text x="195.0" y="252.0" text-anchor="middle" font-size="10.5" font-weight="600" fill="#FFFFFF">0.86</text>
+<rect x="215" y="228" width="40" height="40" fill="#60A5CD" stroke="#FFFFFF" stroke-width="1.2"/>
+<text x="235.0" y="252.0" text-anchor="middle" font-size="10.5" font-weight="600" fill="#0F172A">0.41</text>
+<rect x="255" y="228" width="40" height="40" fill="#5CA3CC" stroke="#FFFFFF" stroke-width="1.2"/>
+<text x="275.0" y="252.0" text-anchor="middle" font-size="10.5" font-weight="600" fill="#0F172A">0.42</text>
+<rect x="295" y="228" width="40" height="40" fill="#F7F6F6" stroke="#FFFFFF" stroke-width="1.2"/>
+<text x="315.0" y="252.0" text-anchor="middle" font-size="10.5" font-weight="600" fill="#0F172A">-0.00</text>
+<rect x="335" y="228" width="40" height="40" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="0.6"/>
+<rect x="375" y="228" width="40" height="40" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="0.6"/>
+<rect x="415" y="228" width="40" height="40" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="0.6"/>
+<rect x="455" y="228" width="40" height="40" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="0.6"/>
+<text x="167" y="292.0" text-anchor="end" font-size="11" fill="#1E293B">Net Price (THB)/Bag</text>
+<rect x="175" y="268" width="40" height="40" fill="#D9E8EF" stroke="#FFFFFF" stroke-width="1.2"/>
+<text x="195.0" y="292.0" text-anchor="middle" font-size="10.5" font-weight="600" fill="#0F172A">0.08</text>
+<rect x="215" y="268" width="40" height="40" fill="#083568" stroke="#FFFFFF" stroke-width="1.2"/>
+<text x="235.0" y="292.0" text-anchor="middle" font-size="10.5" font-weight="600" fill="#FFFFFF">0.98</text>
+<rect x="255" y="268" width="40" height="40" fill="#053061" stroke="#FFFFFF" stroke-width="1.2"/>
+<text x="275.0" y="292.0" text-anchor="middle" font-size="10.5" font-weight="600" fill="#FFFFFF">1.00</text>
+<rect x="295" y="268" width="40" height="40" fill="#F7F1EE" stroke="#FFFFFF" stroke-width="1.2"/>
+<text x="315.0" y="292.0" text-anchor="middle" font-size="10.5" font-weight="600" fill="#0F172A">-0.02</text>
+<rect x="335" y="268" width="40" height="40" fill="#5CA3CC" stroke="#FFFFFF" stroke-width="1.2"/>
+<text x="355.0" y="292.0" text-anchor="middle" font-size="10.5" font-weight="600" fill="#0F172A">0.42</text>
+<rect x="375" y="268" width="40" height="40" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="0.6"/>
+<rect x="415" y="268" width="40" height="40" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="0.6"/>
+<rect x="455" y="268" width="40" height="40" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="0.6"/>
+<text x="167" y="332.0" text-anchor="end" font-size="11" fill="#1E293B">Net Sales Revenue (THB)</text>
+<rect x="175" y="308" width="40" height="40" fill="#154F8C" stroke="#FFFFFF" stroke-width="1.2"/>
+<text x="195.0" y="332.0" text-anchor="middle" font-size="10.5" font-weight="600" fill="#FFFFFF">0.86</text>
+<rect x="215" y="308" width="40" height="40" fill="#60A5CD" stroke="#FFFFFF" stroke-width="1.2"/>
+<text x="235.0" y="332.0" text-anchor="middle" font-size="10.5" font-weight="600" fill="#0F172A">0.41</text>
+<rect x="255" y="308" width="40" height="40" fill="#5CA3CC" stroke="#FFFFFF" stroke-width="1.2"/>
+<text x="275.0" y="332.0" text-anchor="middle" font-size="10.5" font-weight="600" fill="#0F172A">0.42</text>
+<rect x="295" y="308" width="40" height="40" fill="#F7F4F3" stroke="#FFFFFF" stroke-width="1.2"/>
+<text x="315.0" y="332.0" text-anchor="middle" font-size="10.5" font-weight="600" fill="#0F172A">-0.01</text>
+<rect x="335" y="308" width="40" height="40" fill="#053061" stroke="#FFFFFF" stroke-width="1.2"/>
+<text x="355.0" y="332.0" text-anchor="middle" font-size="10.5" font-weight="600" fill="#FFFFFF">1.00</text>
+<rect x="375" y="308" width="40" height="40" fill="#5CA3CC" stroke="#FFFFFF" stroke-width="1.2"/>
+<text x="395.0" y="332.0" text-anchor="middle" font-size="10.5" font-weight="600" fill="#0F172A">0.42</text>
+<rect x="415" y="308" width="40" height="40" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="0.6"/>
+<rect x="455" y="308" width="40" height="40" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="0.6"/>
+<text x="167" y="372.0" text-anchor="end" font-size="11" fill="#1E293B">Double_Day_01</text>
+<rect x="175" y="348" width="40" height="40" fill="#F4F6F6" stroke="#FFFFFF" stroke-width="1.2"/>
+<text x="195.0" y="372.0" text-anchor="middle" font-size="10.5" font-weight="600" fill="#0F172A">0.01</text>
+<rect x="215" y="348" width="40" height="40" fill="#F6F6F7" stroke="#FFFFFF" stroke-width="1.2"/>
+<text x="235.0" y="372.0" text-anchor="middle" font-size="10.5" font-weight="600" fill="#0F172A">0.00</text>
+<rect x="255" y="348" width="40" height="40" fill="#F7F7F7" stroke="#FFFFFF" stroke-width="1.2"/>
+<text x="275.0" y="372.0" text-anchor="middle" font-size="10.5" font-weight="600" fill="#0F172A">-0.00</text>
+<rect x="295" y="348" width="40" height="40" fill="#053061" stroke="#FFFFFF" stroke-width="1.2"/>
+<text x="315.0" y="372.0" text-anchor="middle" font-size="10.5" font-weight="600" fill="#FFFFFF">1.00</text>
+<rect x="335" y="348" width="40" height="40" fill="#F7F6F6" stroke="#FFFFFF" stroke-width="1.2"/>
+<text x="355.0" y="372.0" text-anchor="middle" font-size="10.5" font-weight="600" fill="#0F172A">-0.00</text>
+<rect x="375" y="348" width="40" height="40" fill="#F7F1EE" stroke="#FFFFFF" stroke-width="1.2"/>
+<text x="395.0" y="372.0" text-anchor="middle" font-size="10.5" font-weight="600" fill="#0F172A">-0.02</text>
+<rect x="415" y="348" width="40" height="40" fill="#F7F4F3" stroke="#FFFFFF" stroke-width="1.2"/>
+<text x="435.0" y="372.0" text-anchor="middle" font-size="10.5" font-weight="600" fill="#0F172A">-0.01</text>
+<rect x="455" y="348" width="40" height="40" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="0.6"/>
+<text x="195.0" y="400.0" text-anchor="end" font-size="11" fill="#1E293B" transform="rotate(-40 195.0 400.0)">Volume (Bag)</text>
+<text x="235.0" y="400.0" text-anchor="end" font-size="11" fill="#1E293B" transform="rotate(-40 235.0 400.0)">Bag_Weight_g</text>
+<text x="275.0" y="400.0" text-anchor="end" font-size="11" fill="#1E293B" transform="rotate(-40 275.0 400.0)">Price (THB)/Bag</text>
+<text x="315.0" y="400.0" text-anchor="end" font-size="11" fill="#1E293B" transform="rotate(-40 315.0 400.0)">Discount</text>
+<text x="355.0" y="400.0" text-anchor="end" font-size="11" fill="#1E293B" transform="rotate(-40 355.0 400.0)">Sales Revenue (THB)</text>
+<text x="395.0" y="400.0" text-anchor="end" font-size="11" fill="#1E293B" transform="rotate(-40 395.0 400.0)">Net Price (THB)/Bag</text>
+<text x="435.0" y="400.0" text-anchor="end" font-size="11" fill="#1E293B" transform="rotate(-40 435.0 400.0)">Net Sales Revenue (THB)</text>
+<text x="475.0" y="400.0" text-anchor="end" font-size="11" fill="#1E293B" transform="rotate(-40 475.0 400.0)">Double_Day_01</text>
+<text x="855.0" y="54" text-anchor="middle" font-size="14" font-weight="700" fill="#0F172A">Spearman Correlation Matrix (Rank — Robust)</text>
+<text x="687" y="92.0" text-anchor="end" font-size="11" fill="#1E293B">Volume (Bag)</text>
+<rect x="695" y="68" width="40" height="40" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="0.6"/>
+<rect x="735" y="68" width="40" height="40" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="0.6"/>
+<rect x="775" y="68" width="40" height="40" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="0.6"/>
+<rect x="815" y="68" width="40" height="40" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="0.6"/>
+<rect x="855" y="68" width="40" height="40" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="0.6"/>
+<rect x="895" y="68" width="40" height="40" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="0.6"/>
+<rect x="935" y="68" width="40" height="40" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="0.6"/>
+<rect x="975" y="68" width="40" height="40" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="0.6"/>
+<text x="687" y="132.0" text-anchor="end" font-size="11" fill="#1E293B">Bag_Weight_g</text>
+<rect x="695" y="108" width="40" height="40" fill="#D4E6EE" stroke="#FFFFFF" stroke-width="1.2"/>
+<text x="715.0" y="132.0" text-anchor="middle" font-size="10.5" font-weight="600" fill="#0F172A">0.09</text>
+<rect x="735" y="108" width="40" height="40" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="0.6"/>
+<rect x="775" y="108" width="40" height="40" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="0.6"/>
+<rect x="815" y="108" width="40" height="40" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="0.6"/>
+<rect x="855" y="108" width="40" height="40" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="0.6"/>
+<rect x="895" y="108" width="40" height="40" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="0.6"/>
+<rect x="935" y="108" width="40" height="40" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="0.6"/>
+<rect x="975" y="108" width="40" height="40" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="0.6"/>
+<text x="687" y="172.0" text-anchor="end" font-size="11" fill="#1E293B">Price (THB)/Bag</text>
+<rect x="695" y="148" width="40" height="40" fill="#D3E5EE" stroke="#FFFFFF" stroke-width="1.2"/>
+<text x="715.0" y="172.0" text-anchor="middle" font-size="10.5" font-weight="600" fill="#0F172A">0.09</text>
+<rect x="735" y="148" width="40" height="40" fill="#083669" stroke="#FFFFFF" stroke-width="1.2"/>
+<text x="755.0" y="172.0" text-anchor="middle" font-size="10.5" font-weight="600" fill="#FFFFFF">0.97</text>
+<rect x="775" y="148" width="40" height="40" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="0.6"/>
+<rect x="815" y="148" width="40" height="40" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="0.6"/>
+<rect x="855" y="148" width="40" height="40" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="0.6"/>
+<rect x="895" y="148" width="40" height="40" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="0.6"/>
+<rect x="935" y="148" width="40" height="40" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="0.6"/>
+<rect x="975" y="148" width="40" height="40" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="0.6"/>
+<text x="687" y="212.0" text-anchor="end" font-size="11" fill="#1E293B">Discount</text>
+<rect x="695" y="188" width="40" height="40" fill="#F2F4F6" stroke="#FFFFFF" stroke-width="1.2"/>
+<text x="715.0" y="212.0" text-anchor="middle" font-size="10.5" font-weight="600" fill="#0F172A">0.01</text>
+<rect x="735" y="188" width="40" height="40" fill="#F6F6F7" stroke="#FFFFFF" stroke-width="1.2"/>
+<text x="755.0" y="212.0" text-anchor="middle" font-size="10.5" font-weight="600" fill="#0F172A">0.00</text>
+<rect x="775" y="188" width="40" height="40" fill="#F6F7F7" stroke="#FFFFFF" stroke-width="1.2"/>
+<text x="795.0" y="212.0" text-anchor="middle" font-size="10.5" font-weight="600" fill="#0F172A">0.00</text>
+<rect x="815" y="188" width="40" height="40" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="0.6"/>
+<rect x="855" y="188" width="40" height="40" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="0.6"/>
+<rect x="895" y="188" width="40" height="40" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="0.6"/>
+<rect x="935" y="188" width="40" height="40" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="0.6"/>
+<rect x="975" y="188" width="40" height="40" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="0.6"/>
+<text x="687" y="252.0" text-anchor="end" font-size="11" fill="#1E293B">Sales Revenue (THB)</text>
+<rect x="695" y="228" width="40" height="40" fill="#144D89" stroke="#FFFFFF" stroke-width="1.2"/>
+<text x="715.0" y="252.0" text-anchor="middle" font-size="10.5" font-weight="600" fill="#FFFFFF">0.87</text>
+<rect x="735" y="228" width="40" height="40" fill="#3E8CBF" stroke="#FFFFFF" stroke-width="1.2"/>
+<text x="755.0" y="252.0" text-anchor="middle" font-size="10.5" font-weight="600" fill="#FFFFFF">0.54</text>
+<rect x="775" y="228" width="40" height="40" fill="#3C89BE" stroke="#FFFFFF" stroke-width="1.2"/>
+<text x="795.0" y="252.0" text-anchor="middle" font-size="10.5" font-weight="600" fill="#FFFFFF">0.55</text>
+<rect x="815" y="228" width="40" height="40" fill="#F1F4F5" stroke="#FFFFFF" stroke-width="1.2"/>
+<text x="835.0" y="252.0" text-anchor="middle" font-size="10.5" font-weight="600" fill="#0F172A">0.02</text>
+<rect x="855" y="228" width="40" height="40" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="0.6"/>
+<rect x="895" y="228" width="40" height="40" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="0.6"/>
+<rect x="935" y="228" width="40" height="40" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="0.6"/>
+<rect x="975" y="228" width="40" height="40" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="0.6"/>
+<text x="687" y="292.0" text-anchor="end" font-size="11" fill="#1E293B">Net Price (THB)/Bag</text>
+<rect x="695" y="268" width="40" height="40" fill="#D3E5EE" stroke="#FFFFFF" stroke-width="1.2"/>
+<text x="715.0" y="292.0" text-anchor="middle" font-size="10.5" font-weight="600" fill="#0F172A">0.09</text>
+<rect x="735" y="268" width="40" height="40" fill="#08366A" stroke="#FFFFFF" stroke-width="1.2"/>
+<text x="755.0" y="292.0" text-anchor="middle" font-size="10.5" font-weight="600" fill="#FFFFFF">0.97</text>
+<rect x="775" y="268" width="40" height="40" fill="#053062" stroke="#FFFFFF" stroke-width="1.2"/>
+<text x="795.0" y="292.0" text-anchor="middle" font-size="10.5" font-weight="600" fill="#FFFFFF">1.00</text>
+<rect x="815" y="268" width="40" height="40" fill="#F6E5DD" stroke="#FFFFFF" stroke-width="1.2"/>
+<text x="835.0" y="292.0" text-anchor="middle" font-size="10.5" font-weight="600" fill="#0F172A">-0.06</text>
+<rect x="855" y="268" width="40" height="40" fill="#3C8ABE" stroke="#FFFFFF" stroke-width="1.2"/>
+<text x="875.0" y="292.0" text-anchor="middle" font-size="10.5" font-weight="600" fill="#FFFFFF">0.55</text>
+<rect x="895" y="268" width="40" height="40" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="0.6"/>
+<rect x="935" y="268" width="40" height="40" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="0.6"/>
+<rect x="975" y="268" width="40" height="40" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="0.6"/>
+<text x="687" y="332.0" text-anchor="end" font-size="11" fill="#1E293B">Net Sales Revenue (THB)</text>
+<rect x="695" y="308" width="40" height="40" fill="#144D89" stroke="#FFFFFF" stroke-width="1.2"/>
+<text x="715.0" y="332.0" text-anchor="middle" font-size="10.5" font-weight="600" fill="#FFFFFF">0.87</text>
+<rect x="735" y="308" width="40" height="40" fill="#3E8CBF" stroke="#FFFFFF" stroke-width="1.2"/>
+<text x="755.0" y="332.0" text-anchor="middle" font-size="10.5" font-weight="600" fill="#FFFFFF">0.54</text>
+<rect x="775" y="308" width="40" height="40" fill="#3C89BE" stroke="#FFFFFF" stroke-width="1.2"/>
+<text x="795.0" y="332.0" text-anchor="middle" font-size="10.5" font-weight="600" fill="#FFFFFF">0.55</text>
+<rect x="815" y="308" width="40" height="40" fill="#F7F7F7" stroke="#FFFFFF" stroke-width="1.2"/>
+<text x="835.0" y="332.0" text-anchor="middle" font-size="10.5" font-weight="600" fill="#0F172A">-0.00</text>
+<rect x="855" y="308" width="40" height="40" fill="#053061" stroke="#FFFFFF" stroke-width="1.2"/>
+<text x="875.0" y="332.0" text-anchor="middle" font-size="10.5" font-weight="600" fill="#FFFFFF">1.00</text>
+<rect x="895" y="308" width="40" height="40" fill="#3C8ABE" stroke="#FFFFFF" stroke-width="1.2"/>
+<text x="915.0" y="332.0" text-anchor="middle" font-size="10.5" font-weight="600" fill="#FFFFFF">0.55</text>
+<rect x="935" y="308" width="40" height="40" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="0.6"/>
+<rect x="975" y="308" width="40" height="40" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="0.6"/>
+<text x="687" y="372.0" text-anchor="end" font-size="11" fill="#1E293B">Double_Day_01</text>
+<rect x="695" y="348" width="40" height="40" fill="#F2F4F6" stroke="#FFFFFF" stroke-width="1.2"/>
+<text x="715.0" y="372.0" text-anchor="middle" font-size="10.5" font-weight="600" fill="#0F172A">0.01</text>
+<rect x="735" y="348" width="40" height="40" fill="#F6F6F7" stroke="#FFFFFF" stroke-width="1.2"/>
+<text x="755.0" y="372.0" text-anchor="middle" font-size="10.5" font-weight="600" fill="#0F172A">0.00</text>
+<rect x="775" y="348" width="40" height="40" fill="#F6F7F7" stroke="#FFFFFF" stroke-width="1.2"/>
+<text x="795.0" y="372.0" text-anchor="middle" font-size="10.5" font-weight="600" fill="#0F172A">0.00</text>
+<rect x="815" y="348" width="40" height="40" fill="#053061" stroke="#FFFFFF" stroke-width="1.2"/>
+<text x="835.0" y="372.0" text-anchor="middle" font-size="10.5" font-weight="600" fill="#FFFFFF">1.00</text>
+<rect x="855" y="348" width="40" height="40" fill="#F1F4F5" stroke="#FFFFFF" stroke-width="1.2"/>
+<text x="875.0" y="372.0" text-anchor="middle" font-size="10.5" font-weight="600" fill="#0F172A">0.02</text>
+<rect x="895" y="348" width="40" height="40" fill="#F6E5DD" stroke="#FFFFFF" stroke-width="1.2"/>
+<text x="915.0" y="372.0" text-anchor="middle" font-size="10.5" font-weight="600" fill="#0F172A">-0.06</text>
+<rect x="935" y="348" width="40" height="40" fill="#F7F7F7" stroke="#FFFFFF" stroke-width="1.2"/>
+<text x="955.0" y="372.0" text-anchor="middle" font-size="10.5" font-weight="600" fill="#0F172A">-0.00</text>
+<rect x="975" y="348" width="40" height="40" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="0.6"/>
+<text x="715.0" y="400.0" text-anchor="end" font-size="11" fill="#1E293B" transform="rotate(-40 715.0 400.0)">Volume (Bag)</text>
+<text x="755.0" y="400.0" text-anchor="end" font-size="11" fill="#1E293B" transform="rotate(-40 755.0 400.0)">Bag_Weight_g</text>
+<text x="795.0" y="400.0" text-anchor="end" font-size="11" fill="#1E293B" transform="rotate(-40 795.0 400.0)">Price (THB)/Bag</text>
+<text x="835.0" y="400.0" text-anchor="end" font-size="11" fill="#1E293B" transform="rotate(-40 835.0 400.0)">Discount</text>
+<text x="875.0" y="400.0" text-anchor="end" font-size="11" fill="#1E293B" transform="rotate(-40 875.0 400.0)">Sales Revenue (THB)</text>
+<text x="915.0" y="400.0" text-anchor="end" font-size="11" fill="#1E293B" transform="rotate(-40 915.0 400.0)">Net Price (THB)/Bag</text>
+<text x="955.0" y="400.0" text-anchor="end" font-size="11" fill="#1E293B" transform="rotate(-40 955.0 400.0)">Net Sales Revenue (THB)</text>
+<text x="995.0" y="400.0" text-anchor="end" font-size="11" fill="#1E293B" transform="rotate(-40 995.0 400.0)">Double_Day_01</text>
+<defs><linearGradient id="rdbu1" x1="0" y1="1" x2="0" y2="0">
+<stop offset="0.0%" stop-color="#67001F"/>
+<stop offset="12.5%" stop-color="#B2182B"/>
+<stop offset="25.0%" stop-color="#D6604D"/>
+<stop offset="37.5%" stop-color="#F4A582"/>
+<stop offset="50.0%" stop-color="#F7F7F7"/>
+<stop offset="62.5%" stop-color="#92C5DE"/>
+<stop offset="75.0%" stop-color="#4393C3"/>
+<stop offset="87.5%" stop-color="#2166AC"/>
+<stop offset="100.0%" stop-color="#053061"/>
+</linearGradient></defs>
+<rect x="1030" y="68" width="16" height="320" fill="url(#rdbu1)" stroke="#CBD5E1" stroke-width="1"/>
+<text x="1052" y="72.0" font-size="10" fill="#334155">+1.0 (Blue = Good)</text>
+<text x="1052" y="152.0" font-size="10" fill="#334155">+0.5</text>
+<text x="1052" y="232.0" font-size="10" fill="#334155">0.0</text>
+<text x="1052" y="312.0" font-size="10" fill="#334155">-0.5</text>
+<text x="1052" y="392.0" font-size="10" fill="#334155">-1.0 (Red = Bad)</text>
+</svg>

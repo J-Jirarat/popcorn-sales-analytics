@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 500" width="960" height="500" style="background:#FFFFFF;font-family:Segoe UI, Arial, Helvetica, sans-serif;">
+<rect width="960" height="500" fill="#FFFFFF"/>
+<text x="35" y="36" font-size="20" font-weight="700" fill="#1F2937">Flagship Selection: 3-KPI Breakdown &amp; Weight Sensitivity Analysis</text>
+<text x="35" y="58" font-size="13" fill="#6B7280">Repeat Rate is nearly tied across all 4 branches (41.56%–42.10%, spread 0.54 pp); Ladprao dominates Daily Sales &amp; CAGR</text>
+<text x="35" y="88" font-size="13" font-weight="700" fill="#1F2937">Avg Daily Net Sales (THB/day)</text>
+<text x="107" y="113" text-anchor="end" font-size="11.5" font-weight="700" fill="#1F2937">Ladprao</text>
+<rect x="115" y="100" width="260" height="17" rx="3" fill="#F3F4F6"/>
+<rect x="115" y="100" width="221.4" height="17" rx="3" fill="#0F766E"/>
+<text x="342.4" y="113" font-size="11.5" font-weight="600" fill="#1F2937">11,069 THB</text>
+<text x="107" y="137" text-anchor="end" font-size="11.5" font-weight="400" fill="#1F2937">Ratchada</text>
+<rect x="115" y="124" width="260" height="17" rx="3" fill="#F3F4F6"/>
+<rect x="115" y="124" width="186.2" height="17" rx="3" fill="#2563EB"/>
+<text x="307.2" y="137" font-size="11.5" font-weight="600" fill="#1F2937">9,308 THB</text>
+<text x="107" y="161" text-anchor="end" font-size="11.5" font-weight="400" fill="#1F2937">Siam</text>
+<rect x="115" y="148" width="260" height="17" rx="3" fill="#F3F4F6"/>
+<rect x="115" y="148" width="199.5" height="17" rx="3" fill="#94A3B8"/>
+<text x="320.5" y="161" font-size="11.5" font-weight="600" fill="#1F2937">9,973 THB</text>
+<text x="107" y="185" text-anchor="end" font-size="11.5" font-weight="400" fill="#1F2937">Silom</text>
+<rect x="115" y="172" width="260" height="17" rx="3" fill="#F3F4F6"/>
+<rect x="115" y="172" width="167.5" height="17" rx="3" fill="#94A3B8"/>
+<text x="288.5" y="185" font-size="11.5" font-weight="600" fill="#1F2937">8,376 THB</text>
+<text x="35" y="218" font-size="13" font-weight="700" fill="#1F2937">3-Year CAGR (% per year)</text>
+<text x="107" y="243" text-anchor="end" font-size="11.5" font-weight="700" fill="#1F2937">Ladprao</text>
+<rect x="115" y="230" width="260" height="17" rx="3" fill="#F3F4F6"/>
+<rect x="115" y="230" width="211.6" height="17" rx="3" fill="#0F766E"/>
+<text x="332.6" y="243" font-size="11.5" font-weight="600" fill="#1F2937">+4.48%</text>
+<text x="107" y="267" text-anchor="end" font-size="11.5" font-weight="400" fill="#1F2937">Ratchada</text>
+<rect x="115" y="254" width="260" height="17" rx="3" fill="#F3F4F6"/>
+<rect x="115" y="254" width="112.7" height="17" rx="3" fill="#2563EB"/>
+<text x="233.7" y="267" font-size="11.5" font-weight="600" fill="#1F2937">+2.38%</text>
+<text x="107" y="291" text-anchor="end" font-size="11.5" font-weight="400" fill="#1F2937">Siam</text>
+<rect x="115" y="278" width="260" height="17" rx="3" fill="#F3F4F6"/>
+<rect x="115" y="278" width="17.3" height="17" rx="3" fill="#94A3B8"/>
+<text x="138.3" y="291" font-size="11.5" font-weight="600" fill="#1F2937">+0.37%</text>
+<text x="107" y="315" text-anchor="end" font-size="11.5" font-weight="400" fill="#1F2937">Silom</text>
+<rect x="115" y="302" width="260" height="17" rx="3" fill="#F3F4F6"/>
+<rect x="115" y="302" width="105.5" height="17" rx="3" fill="#94A3B8"/>
+<text x="226.5" y="315" font-size="11.5" font-weight="600" fill="#1F2937">+2.23%</text>
+<text x="35" y="348" font-size="13" font-weight="700" fill="#1F2937">3-Year Repeat Purchase Rate (%)</text>
+<text x="107" y="373" text-anchor="end" font-size="11.5" font-weight="700" fill="#1F2937">Ladprao</text>
+<rect x="115" y="360" width="260" height="17" rx="3" fill="#F3F4F6"/>
+<rect x="115" y="360" width="216.1" height="17" rx="3" fill="#0F766E"/>
+<text x="337.1" y="373" font-size="11.5" font-weight="600" fill="#1F2937">41.56%</text>
+<text x="107" y="397" text-anchor="end" font-size="11.5" font-weight="400" fill="#1F2937">Ratchada</text>
+<rect x="115" y="384" width="260" height="17" rx="3" fill="#F3F4F6"/>
+<rect x="115" y="384" width="218.9" height="17" rx="3" fill="#2563EB"/>
+<text x="339.9" y="397" font-size="11.5" font-weight="600" fill="#1F2937">42.10%</text>
+<text x="107" y="421" text-anchor="end" font-size="11.5" font-weight="400" fill="#1F2937">Siam</text>
+<rect x="115" y="408" width="260" height="17" rx="3" fill="#F3F4F6"/>
+<rect x="115" y="408" width="217.2" height="17" rx="3" fill="#94A3B8"/>
+<text x="338.2" y="421" font-size="11.5" font-weight="600" fill="#1F2937">41.76%</text>
+<text x="107" y="445" text-anchor="end" font-size="11.5" font-weight="400" fill="#1F2937">Silom</text>
+<rect x="115" y="432" width="260" height="17" rx="3" fill="#F3F4F6"/>
+<rect x="115" y="432" width="217.5" height="17" rx="3" fill="#94A3B8"/>
+<text x="338.5" y="445" font-size="11.5" font-weight="600" fill="#1F2937">41.84%</text>
+<line x1="485" y1="80" x2="485" y2="475" stroke="#E5E7EB" stroke-width="1.5"/>
+<text x="510" y="88" font-size="13.5" font-weight="700" fill="#1F2937">Composite Score (0–100) Across Weight Scenarios</text>
+<text x="691.0" y="112" text-anchor="middle" font-size="12" font-weight="700" fill="#0F766E">Ladprao</text>
+<text x="763.0" y="112" text-anchor="middle" font-size="12" font-weight="700" fill="#1F2937">Ratchada</text>
+<text x="835.0" y="112" text-anchor="middle" font-size="12" font-weight="700" fill="#1F2937">Siam</text>
+<text x="907.0" y="112" text-anchor="middle" font-size="12" font-weight="700" fill="#1F2937">Silom</text>
+<text x="645" y="154.0" text-anchor="end" font-size="11.5" fill="#1F2937">Balanced (33/33/33)</text>
+<rect x="658" y="126" width="66" height="48" rx="6" fill="#0F766E"/>
+<text x="691.0" y="155.0" text-anchor="middle" font-size="13.5" font-weight="700" fill="#FFFFFF">66.7</text>
+<rect x="730" y="126" width="66" height="48" rx="6" fill="#E0F2FE"/>
+<text x="763.0" y="155.0" text-anchor="middle" font-size="13.5" font-weight="700" fill="#1F2937">61.2</text>
+<rect x="802" y="126" width="66" height="48" rx="6" fill="#F3F4F6"/>
+<text x="835.0" y="155.0" text-anchor="middle" font-size="13.5" font-weight="700" fill="#1F2937">32.3</text>
+<rect x="874" y="126" width="66" height="48" rx="6" fill="#F3F4F6"/>
+<text x="907.0" y="155.0" text-anchor="middle" font-size="13.5" font-weight="700" fill="#1F2937">32.2</text>
+<text x="645" y="212.0" text-anchor="end" font-size="11.5" fill="#1F2937">Sales-Led (30/40/30)</text>
+<rect x="658" y="184" width="66" height="48" rx="6" fill="#0F766E"/>
+<text x="691.0" y="213.0" text-anchor="middle" font-size="13.5" font-weight="700" fill="#FFFFFF">70.0</text>
+<rect x="730" y="184" width="66" height="48" rx="6" fill="#E0F2FE"/>
+<text x="763.0" y="213.0" text-anchor="middle" font-size="13.5" font-weight="700" fill="#1F2937">58.6</text>
+<rect x="802" y="184" width="66" height="48" rx="6" fill="#F3F4F6"/>
+<text x="835.0" y="213.0" text-anchor="middle" font-size="13.5" font-weight="700" fill="#1F2937">35.0</text>
+<rect x="874" y="184" width="66" height="48" rx="6" fill="#F3F4F6"/>
+<text x="907.0" y="213.0" text-anchor="middle" font-size="13.5" font-weight="700" fill="#1F2937">29.0</text>
+<text x="645" y="270.0" text-anchor="end" font-size="11.5" fill="#1F2937">Growth-Led (25/30/45)</text>
+<rect x="658" y="242" width="66" height="48" rx="6" fill="#0F766E"/>
+<text x="691.0" y="271.0" text-anchor="middle" font-size="13.5" font-weight="700" fill="#FFFFFF">75.0</text>
+<rect x="730" y="242" width="66" height="48" rx="6" fill="#E0F2FE"/>
+<text x="763.0" y="271.0" text-anchor="middle" font-size="13.5" font-weight="700" fill="#1F2937">57.5</text>
+<rect x="802" y="242" width="66" height="48" rx="6" fill="#F3F4F6"/>
+<text x="835.0" y="271.0" text-anchor="middle" font-size="13.5" font-weight="700" fill="#1F2937">27.2</text>
+<rect x="874" y="242" width="66" height="48" rx="6" fill="#F3F4F6"/>
+<text x="907.0" y="271.0" text-anchor="middle" font-size="13.5" font-weight="700" fill="#1F2937">33.2</text>
+<text x="645" y="328.0" text-anchor="end" font-size="11.5" fill="#1F2937">Alt: Within-Q Repeat</text>
+<rect x="658" y="300" width="66" height="48" rx="6" fill="#0F766E"/>
+<text x="691.0" y="329.0" text-anchor="middle" font-size="13.5" font-weight="700" fill="#FFFFFF">83.7</text>
+<rect x="730" y="300" width="66" height="48" rx="6" fill="#E0F2FE"/>
+<text x="763.0" y="329.0" text-anchor="middle" font-size="13.5" font-weight="700" fill="#1F2937">61.2</text>
+<rect x="802" y="300" width="66" height="48" rx="6" fill="#F3F4F6"/>
+<text x="835.0" y="329.0" text-anchor="middle" font-size="13.5" font-weight="700" fill="#1F2937">19.8</text>
+<rect x="874" y="300" width="66" height="48" rx="6" fill="#F3F4F6"/>
+<text x="907.0" y="329.0" text-anchor="middle" font-size="13.5" font-weight="700" fill="#1F2937">37.3</text>
+<text x="645" y="386.0" text-anchor="end" font-size="11.5" fill="#1F2937">Loyalty-Led (45/30/25)*</text>
+<rect x="658" y="358" width="66" height="48" rx="6" fill="#E0F2FE"/>
+<text x="691.0" y="387.0" text-anchor="middle" font-size="13.5" font-weight="700" fill="#1F2937">55.0</text>
+<rect x="730" y="358" width="66" height="48" rx="6" fill="#2563EB"/>
+<text x="763.0" y="387.0" text-anchor="middle" font-size="13.5" font-weight="700" fill="#FFFFFF">67.7</text>
+<rect x="802" y="358" width="66" height="48" rx="6" fill="#F3F4F6"/>
+<text x="835.0" y="387.0" text-anchor="middle" font-size="13.5" font-weight="700" fill="#1F2937">34.8</text>
+<rect x="874" y="358" width="66" height="48" rx="6" fill="#F3F4F6"/>
+<text x="907.0" y="387.0" text-anchor="middle" font-size="13.5" font-weight="700" fill="#1F2937">34.4</text>
+<text x="510" y="445" font-size="11" fill="#6B7280">*Note: In Min-Max scaling, a 0.54 pp Repeat Rate gap (42.10% vs 41.56%)</text>
+<text x="510" y="462" font-size="11" fill="#6B7280">is stretched from 0 to 100, which skews only the 45%-Loyalty scenario.</text>
+</svg>

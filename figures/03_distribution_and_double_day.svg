@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 440" width="920" height="440" style="background:#FFFFFF;font-family:Segoe UI, Arial, Helvetica, sans-serif;">
+<rect width="920" height="440" fill="#FFFFFF"/>
+<text x="45" y="34" font-size="19" font-weight="700" fill="#1F2937">Order Value Skewness (Mean vs. Median) &amp; Double Day Promo Impact</text>
+<text x="45" y="55" font-size="12.5" fill="#6B7280">Ladprao leads on both Mean and Median order value; 5% Double Day discount fails to lift daily revenue (-11.6%)</text>
+<text x="65" y="82" font-size="13.5" font-weight="700" fill="#1F2937">Order Value per Transaction: Mean vs. Median (THB)</text>
+<line x1="65" y1="360.0" x2="495" y2="360.0" stroke="#1F2937" stroke-width="1.5"/>
+<text x="57" y="364.0" text-anchor="end" font-size="11" fill="#6B7280">0</text>
+<line x1="65" y1="322.1" x2="495" y2="322.1" stroke="#E5E7EB" stroke-width="1"/>
+<text x="57" y="326.1" text-anchor="end" font-size="11" fill="#6B7280">200</text>
+<line x1="65" y1="284.3" x2="495" y2="284.3" stroke="#E5E7EB" stroke-width="1"/>
+<text x="57" y="288.3" text-anchor="end" font-size="11" fill="#6B7280">400</text>
+<line x1="65" y1="246.4" x2="495" y2="246.4" stroke="#E5E7EB" stroke-width="1"/>
+<text x="57" y="250.4" text-anchor="end" font-size="11" fill="#6B7280">600</text>
+<line x1="65" y1="208.6" x2="495" y2="208.6" stroke="#E5E7EB" stroke-width="1"/>
+<text x="57" y="212.6" text-anchor="end" font-size="11" fill="#6B7280">800</text>
+<line x1="65" y1="170.7" x2="495" y2="170.7" stroke="#E5E7EB" stroke-width="1"/>
+<text x="57" y="174.7" text-anchor="end" font-size="11" fill="#6B7280">1,000</text>
+<line x1="65" y1="132.9" x2="495" y2="132.9" stroke="#E5E7EB" stroke-width="1"/>
+<text x="57" y="136.9" text-anchor="end" font-size="11" fill="#6B7280">1,200</text>
+<line x1="65" y1="95.0" x2="495" y2="95.0" stroke="#E5E7EB" stroke-width="1"/>
+<text x="57" y="99.0" text-anchor="end" font-size="11" fill="#6B7280">1,400</text>
+<rect x="81.8" y="155.5" width="34" height="204.5" rx="3" fill="#3B82F6"/>
+<text x="98.8" y="150.5" text-anchor="middle" font-size="10.5" font-weight="600" fill="#1F2937">1,080</text>
+<rect x="121.8" y="246.4" width="34" height="113.6" rx="3" fill="#0F766E"/>
+<text x="138.8" y="241.4" text-anchor="middle" font-size="10.5" font-weight="600" fill="#1F2937">600</text>
+<text x="118.8" y="380" text-anchor="middle" font-size="12" font-weight="700" fill="#1F2937">Siam</text>
+<rect x="189.2" y="187.0" width="34" height="173.0" rx="3" fill="#3B82F6"/>
+<text x="206.2" y="182.0" text-anchor="middle" font-size="10.5" font-weight="600" fill="#1F2937">914</text>
+<rect x="229.2" y="257.8" width="34" height="102.2" rx="3" fill="#0F766E"/>
+<text x="246.2" y="252.8" text-anchor="middle" font-size="10.5" font-weight="600" fill="#1F2937">540</text>
+<text x="226.2" y="380" text-anchor="middle" font-size="12" font-weight="700" fill="#1F2937">Silom</text>
+<rect x="296.8" y="165.6" width="34" height="194.4" rx="3" fill="#3B82F6"/>
+<text x="313.8" y="160.6" text-anchor="middle" font-size="10.5" font-weight="600" fill="#1F2937">1,027</text>
+<rect x="336.8" y="246.6" width="34" height="113.4" rx="3" fill="#0F766E"/>
+<text x="353.8" y="241.6" text-anchor="middle" font-size="10.5" font-weight="600" fill="#1F2937">599</text>
+<text x="333.8" y="380" text-anchor="middle" font-size="12" font-weight="700" fill="#1F2937">Ratchada</text>
+<rect x="404.2" y="128.1" width="34" height="231.9" rx="3" fill="#3B82F6"/>
+<text x="421.2" y="123.1" text-anchor="middle" font-size="10.5" font-weight="600" fill="#1F2937">1,225</text>
+<rect x="444.2" y="223.7" width="34" height="136.3" rx="3" fill="#0F766E"/>
+<text x="461.2" y="218.7" text-anchor="middle" font-size="10.5" font-weight="600" fill="#1F2937">720</text>
+<text x="441.2" y="380" text-anchor="middle" font-size="12" font-weight="700" fill="#1F2937">Ladprao</text>
+<rect x="325" y="98" width="12" height="12" rx="2" fill="#3B82F6"/><text x="342" y="108" font-size="11.5" fill="#1F2937">Mean (pulled by bulk orders)</text>
+<rect x="325" y="116" width="12" height="12" rx="2" fill="#0F766E"/><text x="342" y="126" font-size="11.5" fill="#1F2937">Median (typical customer)</text>
+<text x="575" y="82" font-size="13.5" font-weight="700" fill="#1F2937">Avg Daily Net Sales: Normal vs. Double Day</text>
+<line x1="575" y1="360.0" x2="875" y2="360.0" stroke="#1F2937" stroke-width="1.5"/>
+<text x="567" y="364.0" text-anchor="end" font-size="11" fill="#6B7280">0k</text>
+<line x1="575" y1="315.8" x2="875" y2="315.8" stroke="#E5E7EB" stroke-width="1"/>
+<text x="567" y="319.8" text-anchor="end" font-size="11" fill="#6B7280">2k</text>
+<line x1="575" y1="271.7" x2="875" y2="271.7" stroke="#E5E7EB" stroke-width="1"/>
+<text x="567" y="275.7" text-anchor="end" font-size="11" fill="#6B7280">4k</text>
+<line x1="575" y1="227.5" x2="875" y2="227.5" stroke="#E5E7EB" stroke-width="1"/>
+<text x="567" y="231.5" text-anchor="end" font-size="11" fill="#6B7280">6k</text>
+<line x1="575" y1="183.3" x2="875" y2="183.3" stroke="#E5E7EB" stroke-width="1"/>
+<text x="567" y="187.3" text-anchor="end" font-size="11" fill="#6B7280">8k</text>
+<line x1="575" y1="139.2" x2="875" y2="139.2" stroke="#E5E7EB" stroke-width="1"/>
+<text x="567" y="143.2" text-anchor="end" font-size="11" fill="#6B7280">10k</text>
+<line x1="575" y1="95.0" x2="875" y2="95.0" stroke="#E5E7EB" stroke-width="1"/>
+<text x="567" y="99.0" text-anchor="end" font-size="11" fill="#6B7280">12k</text>
+<rect x="608.0" y="145.3" width="84" height="214.7" rx="4" fill="#2563EB"/>
+<text x="650.0" y="125.3" text-anchor="middle" font-size="13" font-weight="700" fill="#1F2937">9,721 THB</text>
+<text x="650.0" y="139.3" text-anchor="middle" font-size="11" fill="#6B7280">(9.14 orders/day)</text>
+<text x="650.0" y="380" text-anchor="middle" font-size="12" font-weight="700" fill="#1F2937">Normal Day</text>
+<text x="650.0" y="396" text-anchor="middle" font-size="11" fill="#6B7280">(0% Off, n=1,060d)</text>
+<rect x="758.0" y="170.1" width="84" height="189.9" rx="4" fill="#D97706"/>
+<text x="800.0" y="150.1" text-anchor="middle" font-size="13" font-weight="700" fill="#1F2937">8,598 THB</text>
+<text x="800.0" y="164.1" text-anchor="middle" font-size="11" fill="#6B7280">(8.64 orders/day)</text>
+<text x="800.0" y="380" text-anchor="middle" font-size="12" font-weight="700" fill="#1F2937">Double Day</text>
+<text x="800.0" y="396" text-anchor="middle" font-size="11" fill="#6B7280">(5% Off, n=36d)</text>
+<text x="45" y="420" font-size="11.5" fill="#6B7280">Takeaway: Overall Skewness = 4.13 (8.3% IQR outliers are genuine bulk orders up to 35 bags). Do not drop bulk orders; avoid relying on 5% discounts.</text>
+</svg>

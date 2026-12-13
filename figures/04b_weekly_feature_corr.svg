@@ -1,0 +1,130 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 500" font-family="Segoe UI, Arial, sans-serif">
+<rect width="660" height="500" fill="#FFFFFF"/>
+<text x="330.0" y="26" text-anchor="middle" font-size="15.5" font-weight="700" fill="#0F172A">Weekly Forecasting Features vs. Net Sales (Train 2023–2024)</text>
+<text x="306.0" y="48" text-anchor="middle" font-size="14" font-weight="700" fill="#0F172A">Pearson Correlation — RdBu (Blue = Positive, Red = Negative)</text>
+<text x="122" y="88.0" text-anchor="end" font-size="11" fill="#1E293B">net_sales</text>
+<rect x="130" y="62" width="44" height="44" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="0.6"/>
+<rect x="174" y="62" width="44" height="44" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="0.6"/>
+<rect x="218" y="62" width="44" height="44" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="0.6"/>
+<rect x="262" y="62" width="44" height="44" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="0.6"/>
+<rect x="306" y="62" width="44" height="44" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="0.6"/>
+<rect x="350" y="62" width="44" height="44" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="0.6"/>
+<rect x="394" y="62" width="44" height="44" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="0.6"/>
+<rect x="438" y="62" width="44" height="44" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="0.6"/>
+<text x="122" y="132.0" text-anchor="end" font-size="11" fill="#1E293B">year_num</text>
+<rect x="130" y="106" width="44" height="44" fill="#C8E0EB" stroke="#FFFFFF" stroke-width="1.2"/>
+<text x="152.0" y="132.0" text-anchor="middle" font-size="10.5" font-weight="600" fill="#0F172A">0.12</text>
+<rect x="174" y="106" width="44" height="44" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="0.6"/>
+<rect x="218" y="106" width="44" height="44" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="0.6"/>
+<rect x="262" y="106" width="44" height="44" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="0.6"/>
+<rect x="306" y="106" width="44" height="44" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="0.6"/>
+<rect x="350" y="106" width="44" height="44" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="0.6"/>
+<rect x="394" y="106" width="44" height="44" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="0.6"/>
+<rect x="438" y="106" width="44" height="44" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="0.6"/>
+<text x="122" y="176.0" text-anchor="end" font-size="11" fill="#1E293B">week_in_q</text>
+<rect x="130" y="150" width="44" height="44" fill="#EEF3F5" stroke="#FFFFFF" stroke-width="1.2"/>
+<text x="152.0" y="176.0" text-anchor="middle" font-size="10.5" font-weight="600" fill="#0F172A">0.02</text>
+<rect x="174" y="150" width="44" height="44" fill="#F7EDE9" stroke="#FFFFFF" stroke-width="1.2"/>
+<text x="196.0" y="176.0" text-anchor="middle" font-size="10.5" font-weight="600" fill="#0F172A">-0.03</text>
+<rect x="218" y="150" width="44" height="44" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="0.6"/>
+<rect x="262" y="150" width="44" height="44" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="0.6"/>
+<rect x="306" y="150" width="44" height="44" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="0.6"/>
+<rect x="350" y="150" width="44" height="44" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="0.6"/>
+<rect x="394" y="150" width="44" height="44" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="0.6"/>
+<rect x="438" y="150" width="44" height="44" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="0.6"/>
+<text x="122" y="220.0" text-anchor="end" font-size="11" fill="#1E293B">n_days</text>
+<rect x="130" y="194" width="44" height="44" fill="#266DAF" stroke="#FFFFFF" stroke-width="1.2"/>
+<text x="152.0" y="220.0" text-anchor="middle" font-size="10.5" font-weight="600" fill="#FFFFFF">0.71</text>
+<rect x="174" y="194" width="44" height="44" fill="#CEE3ED" stroke="#FFFFFF" stroke-width="1.2"/>
+<text x="196.0" y="220.0" text-anchor="middle" font-size="10.5" font-weight="600" fill="#0F172A">0.10</text>
+<rect x="218" y="194" width="44" height="44" fill="#D9E8F0" stroke="#FFFFFF" stroke-width="1.2"/>
+<text x="240.0" y="220.0" text-anchor="middle" font-size="10.5" font-weight="600" fill="#0F172A">0.07</text>
+<rect x="262" y="194" width="44" height="44" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="0.6"/>
+<rect x="306" y="194" width="44" height="44" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="0.6"/>
+<rect x="350" y="194" width="44" height="44" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="0.6"/>
+<rect x="394" y="194" width="44" height="44" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="0.6"/>
+<rect x="438" y="194" width="44" height="44" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="0.6"/>
+<text x="122" y="264.0" text-anchor="end" font-size="11" fill="#1E293B">has_dd</text>
+<rect x="130" y="238" width="44" height="44" fill="#C4DEEA" stroke="#FFFFFF" stroke-width="1.2"/>
+<text x="152.0" y="264.0" text-anchor="middle" font-size="10.5" font-weight="600" fill="#0F172A">0.13</text>
+<rect x="174" y="238" width="44" height="44" fill="#F3F5F6" stroke="#FFFFFF" stroke-width="1.2"/>
+<text x="196.0" y="264.0" text-anchor="middle" font-size="10.5" font-weight="600" fill="#0F172A">0.01</text>
+<rect x="218" y="238" width="44" height="44" fill="#F5C0A9" stroke="#FFFFFF" stroke-width="1.2"/>
+<text x="240.0" y="264.0" text-anchor="middle" font-size="10.5" font-weight="600" fill="#0F172A">-0.17</text>
+<rect x="262" y="238" width="44" height="44" fill="#E6EEF3" stroke="#FFFFFF" stroke-width="1.2"/>
+<text x="284.0" y="264.0" text-anchor="middle" font-size="10.5" font-weight="600" fill="#0F172A">0.04</text>
+<rect x="306" y="238" width="44" height="44" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="0.6"/>
+<rect x="350" y="238" width="44" height="44" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="0.6"/>
+<rect x="394" y="238" width="44" height="44" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="0.6"/>
+<rect x="438" y="238" width="44" height="44" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="0.6"/>
+<text x="122" y="308.0" text-anchor="end" font-size="11" fill="#1E293B">area_Siam</text>
+<rect x="130" y="282" width="44" height="44" fill="#D3E5EE" stroke="#FFFFFF" stroke-width="1.2"/>
+<text x="152.0" y="308.0" text-anchor="middle" font-size="10.5" font-weight="600" fill="#0F172A">0.09</text>
+<rect x="174" y="282" width="44" height="44" fill="#F7F3F2" stroke="#FFFFFF" stroke-width="1.2"/>
+<text x="196.0" y="308.0" text-anchor="middle" font-size="10.5" font-weight="600" fill="#0F172A">-0.01</text>
+<rect x="218" y="282" width="44" height="44" fill="#F7F1EF" stroke="#FFFFFF" stroke-width="1.2"/>
+<text x="240.0" y="308.0" text-anchor="middle" font-size="10.5" font-weight="600" fill="#0F172A">-0.02</text>
+<rect x="262" y="282" width="44" height="44" fill="#ECF2F4" stroke="#FFFFFF" stroke-width="1.2"/>
+<text x="284.0" y="308.0" text-anchor="middle" font-size="10.5" font-weight="600" fill="#0F172A">0.03</text>
+<rect x="306" y="282" width="44" height="44" fill="#F5F6F6" stroke="#FFFFFF" stroke-width="1.2"/>
+<text x="328.0" y="308.0" text-anchor="middle" font-size="10.5" font-weight="600" fill="#0F172A">0.01</text>
+<rect x="350" y="282" width="44" height="44" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="0.6"/>
+<rect x="394" y="282" width="44" height="44" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="0.6"/>
+<rect x="438" y="282" width="44" height="44" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="0.6"/>
+<text x="122" y="352.0" text-anchor="end" font-size="11" fill="#1E293B">area_Ratchada</text>
+<rect x="130" y="326" width="44" height="44" fill="#F6DED4" stroke="#FFFFFF" stroke-width="1.2"/>
+<text x="152.0" y="352.0" text-anchor="middle" font-size="10.5" font-weight="600" fill="#0F172A">-0.08</text>
+<rect x="174" y="326" width="44" height="44" fill="#F3F5F6" stroke="#FFFFFF" stroke-width="1.2"/>
+<text x="196.0" y="352.0" text-anchor="middle" font-size="10.5" font-weight="600" fill="#0F172A">0.01</text>
+<rect x="218" y="326" width="44" height="44" fill="#F0F4F5" stroke="#FFFFFF" stroke-width="1.2"/>
+<text x="240.0" y="352.0" text-anchor="middle" font-size="10.5" font-weight="600" fill="#0F172A">0.02</text>
+<rect x="262" y="326" width="44" height="44" fill="#F7ECE7" stroke="#FFFFFF" stroke-width="1.2"/>
+<text x="284.0" y="352.0" text-anchor="middle" font-size="10.5" font-weight="600" fill="#0F172A">-0.03</text>
+<rect x="306" y="326" width="44" height="44" fill="#F7F5F4" stroke="#FFFFFF" stroke-width="1.2"/>
+<text x="328.0" y="352.0" text-anchor="middle" font-size="10.5" font-weight="600" fill="#0F172A">-0.01</text>
+<rect x="350" y="326" width="44" height="44" fill="#EA8E70" stroke="#FFFFFF" stroke-width="1.2"/>
+<text x="372.0" y="352.0" text-anchor="middle" font-size="10.5" font-weight="600" fill="#0F172A">-0.33</text>
+<rect x="394" y="326" width="44" height="44" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="0.6"/>
+<rect x="438" y="326" width="44" height="44" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="0.6"/>
+<text x="122" y="396.0" text-anchor="end" font-size="11" fill="#1E293B">area_Ladprao</text>
+<rect x="130" y="370" width="44" height="44" fill="#99C9E0" stroke="#FFFFFF" stroke-width="1.2"/>
+<text x="152.0" y="396.0" text-anchor="middle" font-size="10.5" font-weight="600" fill="#0F172A">0.23</text>
+<rect x="174" y="370" width="44" height="44" fill="#F3F5F6" stroke="#FFFFFF" stroke-width="1.2"/>
+<text x="196.0" y="396.0" text-anchor="middle" font-size="10.5" font-weight="600" fill="#0F172A">0.01</text>
+<rect x="218" y="370" width="44" height="44" fill="#F0F4F5" stroke="#FFFFFF" stroke-width="1.2"/>
+<text x="240.0" y="396.0" text-anchor="middle" font-size="10.5" font-weight="600" fill="#0F172A">0.02</text>
+<rect x="262" y="370" width="44" height="44" fill="#F7ECE7" stroke="#FFFFFF" stroke-width="1.2"/>
+<text x="284.0" y="396.0" text-anchor="middle" font-size="10.5" font-weight="600" fill="#0F172A">-0.03</text>
+<rect x="306" y="370" width="44" height="44" fill="#F7F5F4" stroke="#FFFFFF" stroke-width="1.2"/>
+<text x="328.0" y="396.0" text-anchor="middle" font-size="10.5" font-weight="600" fill="#0F172A">-0.01</text>
+<rect x="350" y="370" width="44" height="44" fill="#EA8E70" stroke="#FFFFFF" stroke-width="1.2"/>
+<text x="372.0" y="396.0" text-anchor="middle" font-size="10.5" font-weight="600" fill="#0F172A">-0.33</text>
+<rect x="394" y="370" width="44" height="44" fill="#E98C6F" stroke="#FFFFFF" stroke-width="1.2"/>
+<text x="416.0" y="396.0" text-anchor="middle" font-size="10.5" font-weight="600" fill="#0F172A">-0.34</text>
+<rect x="438" y="370" width="44" height="44" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="0.6"/>
+<text x="152.0" y="426.0" text-anchor="end" font-size="11" fill="#1E293B" transform="rotate(-40 152.0 426.0)">net_sales</text>
+<text x="196.0" y="426.0" text-anchor="end" font-size="11" fill="#1E293B" transform="rotate(-40 196.0 426.0)">year_num</text>
+<text x="240.0" y="426.0" text-anchor="end" font-size="11" fill="#1E293B" transform="rotate(-40 240.0 426.0)">week_in_q</text>
+<text x="284.0" y="426.0" text-anchor="end" font-size="11" fill="#1E293B" transform="rotate(-40 284.0 426.0)">n_days</text>
+<text x="328.0" y="426.0" text-anchor="end" font-size="11" fill="#1E293B" transform="rotate(-40 328.0 426.0)">has_dd</text>
+<text x="372.0" y="426.0" text-anchor="end" font-size="11" fill="#1E293B" transform="rotate(-40 372.0 426.0)">area_Siam</text>
+<text x="416.0" y="426.0" text-anchor="end" font-size="11" fill="#1E293B" transform="rotate(-40 416.0 426.0)">area_Ratchada</text>
+<text x="460.0" y="426.0" text-anchor="end" font-size="11" fill="#1E293B" transform="rotate(-40 460.0 426.0)">area_Ladprao</text>
+<defs><linearGradient id="rdbu2" x1="0" y1="1" x2="0" y2="0">
+<stop offset="0.0%" stop-color="#67001F"/>
+<stop offset="12.5%" stop-color="#B2182B"/>
+<stop offset="25.0%" stop-color="#D6604D"/>
+<stop offset="37.5%" stop-color="#F4A582"/>
+<stop offset="50.0%" stop-color="#F7F7F7"/>
+<stop offset="62.5%" stop-color="#92C5DE"/>
+<stop offset="75.0%" stop-color="#4393C3"/>
+<stop offset="87.5%" stop-color="#2166AC"/>
+<stop offset="100.0%" stop-color="#053061"/>
+</linearGradient></defs>
+<rect x="505" y="62" width="16" height="352" fill="url(#rdbu2)" stroke="#CBD5E1" stroke-width="1"/>
+<text x="527" y="66.0" font-size="10" fill="#334155">+1.0 (Blue = Good)</text>
+<text x="527" y="154.0" font-size="10" fill="#334155">+0.5</text>
+<text x="527" y="242.0" font-size="10" fill="#334155">0.0</text>
+<text x="527" y="330.0" font-size="10" fill="#334155">-0.5</text>
+<text x="527" y="418.0" font-size="10" fill="#334155">-1.0 (Red = Bad)</text>
+</svg>
