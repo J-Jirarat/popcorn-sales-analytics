@@ -4,7 +4,7 @@
 [![Open Forecasting in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/J-Jirarat/popcorn-sales-analytics/blob/main/notebooks/02_sales_forecasting_lr.ipynb)
 
 > **รายวิชา:** DS512/DS513 Data Analytics & DS514/DS515 Data Science
-> **Repository:** `https://github.com/J-Jirarat/popcorn-sales-analytics` — กดปุ่ม **Open in Colab** ด้านบนแล้วเลือก **Runtime → Run all** เพื่อรันซ้ำได้ทันที (เมื่อตั้ง Repo เป็น Public)
+> **Repository:** `https://github.com/J-Jirarat/popcorn-sales-analytics` 
 
 ### สมาชิกกลุ่ม (Team Members)
 
