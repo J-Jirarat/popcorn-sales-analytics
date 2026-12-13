@@ -4,7 +4,7 @@
 [![Open Forecasting in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/J-Jirarat/popcorn-sales-analytics/blob/main/notebooks/02_sales_forecasting_lr.ipynb)
 
 > **รายวิชา:** DS512/DS513 Data Analytics & DS514/DS515 Data Science
-> **Repository:** `https://github.com/J-Jirarat/popcorn-sales-analytics` 
+
 
 ### สมาชิกกลุ่ม (Team Members)
 
@@ -244,8 +244,3 @@ yp_te = pipe.predict(X_te)
 3. **ข้อมูลปัจจัยภายนอกที่ยังไม่มี:** หากต้องการลด MAE ลงอีกในอนาคต ควรเก็บข้อมูล Foot Traffic ของห้าง, วันหยุดนักขัตฤกษ์, สภาพอากาศ และรายการสั่งซื้อล่วงหน้าของลูกค้าองค์กร (B2B Pre-orders)
 
 ---
-
-## 6. วิธีรันซ้ำบน Google Colab (Reproducibility)
-
-1. เปิด [01_eda_and_branch_selection.ipynb](notebooks/01_eda_and_branch_selection.ipynb) บน Google Colab (หรือคลิกปุ่ม **Open EDA in Colab** ด้านบนสุด) → กด **Runtime → Run all** โค้ดจะดึงไฟล์ `data/processed/sales_data.csv` จาก GitHub ให้อัตโนมัติเพื่อรัน Data Quality Audit, Correlation Analysis, EDA และคัดเลือกสาขาหลัก
-2. เปิด [02_sales_forecasting_lr.ipynb](notebooks/02_sales_forecasting_lr.ipynb) บน Google Colab (หรือคลิกปุ่ม **Open Forecasting in Colab** ด้านบนสุด) → กด **Runtime → Run all** เพื่อรันการเทียบ Granularity, Feature Correlation, Linear Regression / Ridge / Lasso และสร้างกราฟ Diagnostics ทั้งหมด
