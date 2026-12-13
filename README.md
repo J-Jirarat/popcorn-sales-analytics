@@ -1,4 +1,4 @@
-# Final Project DS512/DS513 – DS514/DS515: Popcorn Shop Flagship Branch Selection & Sales Forecasting (2023–2025)
+# Final Project DS514/DS515: Popcorn Shop Flagship Branch Selection & Sales Forecasting (2023–2025)
 
 [![Open EDA in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/J-Jirarat/popcorn-sales-analytics/blob/main/notebooks/01_eda_and_branch_selection.ipynb)
 [![Open Forecasting in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/J-Jirarat/popcorn-sales-analytics/blob/main/notebooks/02_sales_forecasting_lr.ipynb)
